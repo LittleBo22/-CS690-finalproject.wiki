@@ -39,43 +39,42 @@ Use Case 3: resident engagement for community events
 
 Functional requirements for UC1
 * [FR1: Each current and new resident receives a link to the app from management.](https://github.com/LittleBo22/-CS690-finalproject/issues/1)
-* FR2: Resident fills out basic information about self to set up a profile - High
-* FR3: Resident creates a username and password - High
-* FR4: The system stores each resident’s profile, username and password - High
+* [FR2: Resident fills out basic information about self to set up a profile](https://github.com/LittleBo22/-CS690-finalproject/issues/2) 
+* [FR3: Resident creates a username and password](https://github.com/LittleBo22/-CS690-finalproject/issues/3)
+* [FR4: System stores resident profiles](https://github.com/LittleBo22/-CS690-finalproject/issues/4)
 
 Functional requirements for UC2
-* FR1: The system allows for admin login to create/ post a new announcement - Medium
-* FR2: Apart Manager enters the information that should be displayed to all residents
-* FR3: System saves and displays announcements until a new announcement is posted by the apartment manager. -High
+* [FR1: The system allows for admin login to create/ post a new announcement](https://github.com/LittleBo22/-CS690-finalproject/issues/5)
+* [FR2: Apart Manager enters the information that should be displayed to all residents](https://github.com/LittleBo22/-CS690-finalproject/issues/6)
+* [FR3: System saves and displays announcements until a new announcement is posted by the apartment manager.](https://github.com/LittleBo22/-CS690-finalproject/issues/7)
 
 Functional requirements for UC3
-* FR1: Resident signs into the system -low
-* FR2: Resident can select whichever tab they want to view - low
-* FR3: Each tab displays information relevant to the topic (Events, Carpool school dropoff, general) - medium
-* FR4: Residents can view, create their own posts, sign up - medium
-* FR5: The system saves info if the user decides to create or sign up for events in their profile - high
+* [FR1: Resident signs into the system.](https://github.com/LittleBo22/-CS690-finalproject/issues/8)
+* [FR2: Resident can select a tab (Events, Carpool school dropoff, General)](https://github.com/LittleBo22/-CS690-finalproject/issues/9)
+* [FR3: Residents can view, create their own posts, sign up](https://github.com/LittleBo22/-CS690-finalproject/issues/10)
+* [FR4: The system saves info if the user decides to create or sign up for events](https://github.com/LittleBo22/-CS690-finalproject/issues/11)
 
 ### Non-Functional Requirements
 
 Non-functional requirements for UC1:
-* NF1: The app should be easily accessible to all residents (ie: through app download, website url, QR code) - medium
-* NF2: The set up process to create a profile shouldn’t have too many questions -medium
-* NF3: The login screen should be simple and easy to enter username and password -medium
-* NF4: The app should be easily to navigate once logged in - low
+* [NF1: The app should be easily accessible to all residents (ie: through app download, website url, QR code)](https://github.com/LittleBo22/-CS690-finalproject/issues/12)
+* [NF2: The set up process to create a profile shouldn’t have too many questions](https://github.com/LittleBo22/-CS690-finalproject/issues/13)
+* [NF3: The login screen should be simple and easy to enter username and password](https://github.com/LittleBo22/-CS690-finalproject/issues/14)
+* [NF4: The app should be easy to navigate once logged in](https://github.com/LittleBo22/-CS690-finalproject/issues/15)
 
-Non-functional requirements for UC1:
-* NF1: On the main screen of app there is an option for admin or resident login - low
-* NF2: Once apart manager logs in there should be a tab for announcements - medium
+Non-functional requirements for UC2:
+* [NF1: On the main screen of app there is an option for admin or resident login](https://github.com/LittleBo22/-CS690-finalproject/issues/16)
+* [NF2: Once apartment manager logs in there should be a tab for announcements](https://github.com/LittleBo22/-CS690-finalproject/issues/17)
      1. Apart Manager enters information for announcement and saves it
-* NF3: Information is displayed to each resident once they log in- medium
+* [NF3: Information is displayed to each resident once they log in](https://github.com/LittleBo22/-CS690-finalproject/issues/19)
      1. Maybe there is a way for the user to not have the announcement displayed??
 
 Non-functional requirements for UC3:
-* NF1: A tab for Events - this displays any events happening within the community that residents that view, sign up to participate, or post their own event -High
-* NF2: A tab for Carpool - school dropoff - this should display those that
- are being picked up: child’s name, parent’s name, address and who is driving. Maybe this is done in a calendar? - HIgh
-* NF3: A tab for general information - this is a catchall tab where residents can post information general to the community (ie: lost cat, help painting shed, etc) - High
-* NF4: The system should save changes as residents make changes to either making a new post or signing up for something. -High
+* [NF1: A tab for Events](https://github.com/LittleBo22/-CS690-finalproject/issues/20) - this displays any events happening within the community that residents can view, sign up to participate, or post their own event
+* [NF2: A tab for Carpool School dropoff](https://github.com/LittleBo22/-CS690-finalproject/issues/21) - this should display those that are being picked up: child’s name, parent’s name, address and who is driving. 
+     1. Maybe this is done in a calendar?
+* [NF3: A tab for general information](https://github.com/LittleBo22/-CS690-finalproject/issues/22) - this is a catchall tab where residents can post information general to the community (ie: lost cat, help painting shed, etc)
+* [NF4: The system should display changes as residents make changes to either making a new post or signing up for something.](https://github.com/LittleBo22/-CS690-finalproject/issues/23)
 
 
 
