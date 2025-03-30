@@ -38,7 +38,7 @@ Use Case 3: resident engagement for community events
 ### Functional Requirements
 
 Functional requirements for UC1
-* FR1: Each current and new resident receives a link to the app from management. - Medium
+* [FR1: Each current and new resident receives a link to the app from management.](https://github.com/LittleBo22/-CS690-finalproject/issues/1)
 * FR2: Resident fills out basic information about self to set up a profile - High
 * FR3: Resident creates a username and password - High
 * FR4: The system stores each resident’s profile, username and password - High
