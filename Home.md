@@ -3,39 +3,42 @@
 ### Actors: 
 Apartment Manager/ Residents
 
-### Business Requirement
-BR1: To create software that organizes and effectively disseminates information to residents at the apartment complex. The software should allow residents to be able to:
-* Introduce themselves
-* see announcements from management applicable to all residents
-* community events
-* carpool signup
-* general information shared by residents to residents
+### Business Requirement:
+BR1: To create software that efficiently allows apartment management and residents to view, add, and delete items in an organized way through the use of a calendar.
 
-### Use Cases
-Use Case 1: Collect resident data
-* ID: UC1
-* Actor: Apartment Manager/ resident
-* Flow: 
-     1. apartment manager provides link to each resident to the app for residents to choose to sign 
-        up/ create a log-in
+### Use Cases:
+Use Case1: items from residents on the calendar
+ID: UC1
+Actor: resident
+Flow: 
+resident can add items to the calendar
+resident can delete items from the calendar
+resident can view the calendar
 
-Use Case 2: announcements to all residents from apartment management
-* ID: UC2
-* Actor: apartment manager
-* Flow:
-     1. Apartment manager has an admin login to the system
-     2. Apartment manager can post announcements to all residents that are displayed within the app upon login
+Use Case 2: items from apartment management on the calendar
+ID: UC2
+Actor: apartment manager
+Flow:
+Apartment manager can add items to the calendar
+Apartment manager can delete items from the calendar
+Apartment manager can view the calendar
 
-Use Case 3: resident engagement for community events
-* ID: UD3
-* Actor: Residents
-* Flow:
-     1. Resident logs into the system
-     2. Tab for Community Events that residents can view, create or sign up for
-     3. Tab for carpool school drop-off
-     4. Tab for residents to post general information to share with other residents
+### Functional Requirements:
 
-### Functional Requirements
+Functional requirements for UC1
+FR1: Resident select if they want to view, add or delete from the calendar - low
+FR2: Resident can add information to the calendar. - Medium
+FR3: Resident can select an item (they posted) already on the calendar to be removed - Medium
+FR4: Resident can view the calendar without making changes - low
+FR5: System saves changes made to the calendar -High
+
+Functional requirements for UC2
+FR1: Apartment manager selects if they want to view, add or delete from the calendar - low
+FR2: Apartment manager can add information to the calendar. - Medium
+FR3: Apartment manager can select an item already on the calendar to be removed - Medium
+FR4: Apartment manager can view the calendar without making changes - low
+FR5: System saves changes made to the calendar -High
+
 
 Functional requirements for UC1
 * [FR1: Each current and new resident receives a link to the app from management.](https://github.com/LittleBo22/-CS690-finalproject/issues/1)
@@ -55,6 +58,14 @@ Functional requirements for UC3
 * [FR4: The system saves info if the user decides to create or sign up for events](https://github.com/LittleBo22/-CS690-finalproject/issues/11)
 
 ### Non-Functional Requirements
+NF1: calendar screen displays options to select view, add, or delete - low
+NF2: view displays the calendar -medium
+NF3: add first asks resident or apartment manager - high
+    residents fill out Name, phone number, description
+    apartment manager fills out description to be displayed
+NF4: delete first asks, resident or apartment manager - high
+    resident fills out date, selects item and presses delete
+    apartment manager fills out date, selects item and presses delete
 
 Non-functional requirements for UC1:
 * [NF1: The app should be easily accessible to all residents (ie: through app download, website url, QR code)](https://github.com/LittleBo22/-CS690-finalproject/issues/12)
