@@ -61,7 +61,7 @@ Functional requirements for UC2
 
 Functional requirements for UC3
 * FR1: [user selects if they are apartment manager or resident](https://github.com/LittleBo22/-CS690-finalproject/issues/2)
-* FR2: [user enters their first and last name](https://github.com/LittleBo22/-CS690-finalproject/issues/3)user enters their first and last name
+* FR2: [user enters their first and last name](https://github.com/LittleBo22/-CS690-finalproject/issues/3)
 
 ### Non-Functional Requirements:
 
