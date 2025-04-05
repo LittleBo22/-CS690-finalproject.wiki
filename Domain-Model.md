@@ -18,3 +18,5 @@
 
 **viewing the calendar**
 1. select the view button and the calendar is displayed
+
+![CS690 domain model](https://github.com/user-attachments/assets/932109af-8f12-4832-abbb-05c51b293e9d)
