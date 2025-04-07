@@ -6,4 +6,4 @@
 - Delete from the calendar (Resident) > select a month > select a day > receive a list of what the user has entered > select from the list > submit > Main 
   screen
 - Delete from the calendar (Apartment Manager) > select a month > select a day > receive a list of all items > select from the list > submit > main screen 
-- View > displays the calendar (user can press E to Exit)
+- View > displays the calendar (user can press E to Exit or M for Main screen)
