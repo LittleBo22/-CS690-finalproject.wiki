@@ -25,4 +25,5 @@
 3. edit content
 4. submit and save
 
-![CS690 domain model](https://github.com/user-attachments/assets/932109af-8f12-4832-abbb-05c51b293e9d)
+![CS690 - Domain model](https://github.com/user-attachments/assets/8a801228-c0d9-4b97-b8b2-8beb90bfe7d5)
+
