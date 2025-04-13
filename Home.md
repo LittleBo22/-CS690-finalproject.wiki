@@ -30,7 +30,7 @@ BR1: To create software that efficiently allows apartment management and residen
 ### Use Cases:
 
 Use Case 1: User Logs into the system
-* ID: UC3
+* ID: UC1
 * Actor: user
 * Flow: enter user ID to log in and view calendar. User ID consists of first two letters of first and last name and apartment number for residents. Admin login is admin + first two letters of first and last name.
 
