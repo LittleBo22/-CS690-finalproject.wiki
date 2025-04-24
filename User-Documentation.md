@@ -5,7 +5,7 @@ This document is to show how to run and use a running application.
 
 ### Usage
 - You will be asked to enter a userID
-   - use the first two letters or first and last name + a number
+   - use the first two letters of your first and last name + a number
 - If a calendar already exists items will print. If not, one will be created once the calendar is saved
 - A list of options will be presented to you
 - User can select an option by entering the number next to the selection
