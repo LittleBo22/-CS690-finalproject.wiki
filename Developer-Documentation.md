@@ -31,6 +31,5 @@ The repository is protected so you can not directly commit to the main branch. P
 ### Making a release
 - Inside the solution directory
    - `dotnet publish`
-   - Copy/paste kasp22.txt (or userID saved calendar) file to the publish folder noted in the output of the command
    - `zip -r CalendarProject.zip *` to create the zip file of the executables
 - Create a new release in Github with the appropriate version number and notes
