@@ -14,6 +14,6 @@ This document is to show how to run and use a running application.
    - enter a title
    - enter a description
 - An option to add more or save will be presented. Select one. When you are done you can select save and the calendar will create a text file with your userID that holds what you added.
-- The loop should return to the beginning to allow the user to select another option.
+
 
 
