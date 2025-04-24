@@ -1,11 +1,9 @@
-- Select User Type > Apartment Manager or Resident > Enter First and Last Name
-
-**This happens in a loop**
-- Main screen displays 3 options > Add / Delete / View
+- Enter UserID using first two initials of first and last name
+- If the user has a calendar then a list of the items will print to the user, but not for first time users
+- Main screen displays calendar options > Add / Edit/ Delete / View / Exit
 - User makes their selection
    - Add to the calendar > select month > select day > enter a title > enter a description > submit > data is saved > main screen
-   - Delete from the calendar (Resident) > select a month > select a day > receive a list of what the user has entered > select from the list > submit > 
-     data is saved > main screen
-   - Delete from the calendar (Apartment Manager) > select a month > select a day > receive a list of all items > select from the list > submit > data is 
-     saved > main screen 
-   - View > displays the calendar (user can press E to Exit or M for Main screen)
+   - Delete from the calendar > list of items is presented to user > asked to select which item to delete > save will remove item from the calendar
+   - Edit > list of item is presented to the user > select which item > enter a new description > save will update the info to the calendar
+   - View > displays the calendar
+   - Exit > app ends and a txt file is created for the user
